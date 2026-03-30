@@ -3,7 +3,6 @@
 """
 
 from typing import List
-from collections import deque
 
 
 def bubble_sort(arr: List[int]) -> List[int]:

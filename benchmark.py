@@ -2,7 +2,6 @@
 Скрипт для генерации тестовых данных и замеров времени сортировки.
 """
 
-import random
 import time
 import json
 from typing import List, Callable, Dict, Any
